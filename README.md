@@ -27,6 +27,7 @@ The full 2-year roadmap is in [ROADMAP.md](ROADMAP.md): Python → data → mach
 | 1 | First Python program + BMI calculator | *link* |
 
 ## 🤝 Connect
+- 🌐 Website and blog: [divinemaraizu.com](https://divinemaraizu.com)
 - LinkedIn: *add link*
 - X / Twitter: *add link*
 
