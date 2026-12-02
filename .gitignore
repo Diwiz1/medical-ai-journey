@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Secrets: never publish API keys
+.env
+*.key
+
+# Data: patient data must NEVER go on GitHub
+data/
+*.csv.gz
+*.dcm
+
+# System
+.DS_Store
+Thumbs.db
+.vscode/
