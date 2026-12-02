@@ -1,4 +1,4 @@
-# 🩺 From Medical Student to Medical AI Engineer
+#  From Medical Student to Medical AI Engineer
 
 I'm a medical student in Nigeria 🇳🇬 learning to build AI for healthcare, **starting from zero**.
 I'm learning in public: every line of code, every project and every mistake goes here.
