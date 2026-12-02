@@ -28,7 +28,7 @@ The full 2-year roadmap is in [ROADMAP.md](ROADMAP.md): Python → data → mach
 
 ## 🤝 Connect
 - 🌐 Website and blog: [divinemaraizu.com](https://divinemaraizu.com)
-- LinkedIn: *add link*
-- X / Twitter: *add link*
+- LinkedIn: *https://www.linkedin.com/in/divine-maraizu-48b706216?utm_source=share_via&utm_content=profile&utm_medium=member_ios*
+
 
 *If you're also learning, or you work in health AI, especially in Africa, I'd love to connect.*
